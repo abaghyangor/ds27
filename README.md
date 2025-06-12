@@ -1,2 +1,8 @@
-# ds27
-IDX Exchange DS27
+
+## 📁 Project Structure
+
+- `data/` — Raw and cleaned datasets
+- `notebooks/` — Jupyter notebooks for EDA, preprocessing, modeling, and evaluation
+- `output/` — Final model predictions, plots, and analysis exports
+- `documentation/` - Details the steps taken during the analysis and reasoning behind decisions
+made at each stage, we will have documentation per each stage, then combine everything into 1 file at the end
