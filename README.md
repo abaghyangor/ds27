@@ -1,3 +1,7 @@
+# California Real Estate Price Prediction  
+** DS 27**  
+Gor Abaghyan(Team Leader)  ·  Dai Wang  ·  Hanqing Zhang  ·  Lifan (Maggie) Zhao
+
 ## Project Overview
 This project uses Python and machine learning techniques to predict real estate prices in California based on a variety of property features.
 
