@@ -22,4 +22,5 @@ Don't pay attention to empty files in folders
 
 Open JupyterLab or Jupyter Notebook and start with:
 01_data_exploration.ipynb
+
 The number is the order that notebook should be run.
