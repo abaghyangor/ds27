@@ -17,3 +17,9 @@ Don't pay attention to empty files in folders
 - Feature engineering (e.g., log transformations, categorical encoding)
 - Model training using Linear Regression, Random Forest, and XGBoost
 - Model evaluation using **R²** and **MAPE**
+
+## Run a notebook
+
+Open JupyterLab or Jupyter Notebook and start with:
+01_data_exploration.ipynb
+The number is the order that notebook should be run.
