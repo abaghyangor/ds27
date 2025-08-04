@@ -1,3 +1,6 @@
+## Project Overview
+Using Python to develop machine learning models to predict Real Estate in California.
+
 
 ## 📁 Project Structure
 - `data/` — Raw and cleaned datasets
