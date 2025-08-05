@@ -36,4 +36,4 @@ We kept columns with strong correlation to **ClosePrice**, including:
 
 ## Outlier Removal  
 Outliers in numerical features were removed using **IQR filtering**:  
-- Tried ranges: **0.25–0.75**, **0.1–0.9**, **0.01–0.99**, and final: **0.05–0.95**
+- Tried ranges: **0.25–0.75**, **0.1–0.9**, **0.01–0.99**, **0.05–0.95**. We chose **0.25-0.75** for Final Model.
