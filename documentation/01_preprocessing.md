@@ -1,7 +1,7 @@
-\# Data Preprocessing
+# Data Preprocessing
 
-\#\# Columns Kept  
-We kept columns with strong correlation to \`ClosePrice\`, including:
+## Columns Kept  
+We kept columns with strong correlation to **ClosePrice**, including:
 
 1. ViewYN  
 2. PoolPrivateYN  
@@ -28,12 +28,12 @@ We kept columns with strong correlation to \`ClosePrice\`, including:
 23. GarageSpaces  
 24. ClosePrice
 
-\#\# Null Handling  
-\- Columns/rows with \*\*≥30% nulls\*\* were dropped  
-\- For remaining:  
-  \- \*\*Numerical\*\* columns: filled with \*\*median\*\*  
-  \- \*\*Address/location\*\* fields: filled using \`geopy\` with latitude/longitude
+## Null Handling  
+- Columns\rows with **≥30% nulls** were dropped  
+- For remaining:  
+  - **Numerical** columns: filled with **median**  
+  - **Address\location** fields: filled using **geopy** with latitude\longitude
 
-\#\# Outlier Removal  
-Outliers in numerical features were removed using \*\*IQR filtering\*\*:  
-\- Tried ranges: \`0.25–0.75\`, \`0.1–0.9\`, \`0.01–0.99\`, and final: \`0.05–0.95\`
+## Outlier Removal  
+Outliers in numerical features were removed using **IQR filtering**:  
+- Tried ranges: **0.25–0.75**, **0.1–0.9**, **0.01–0.99**, and final: **0.05–0.95**
